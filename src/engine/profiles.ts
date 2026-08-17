@@ -158,5 +158,15 @@ export const BASE_PROFILES: Record<string, ModeOpts> = {
     rDot: 0.021,
     iconD: 1,
     rMin: 0.25
+  },
+  morph3d: {
+    latRings: 17,
+    lonDensity: 44,
+    rBase: 0.6,
+    rDepth: 1.7,
+    inkFar: 0.62,
+    inkSpan: 0.54,
+    rsPow: 0.6,
+    rMin: 0.3
   }
 };

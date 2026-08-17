@@ -11,7 +11,8 @@ const STATES: Array<{ state: OrbState; blurb: string }> = [
   { state: 'weaving', blurb: 'three strands plait around the sphere' },
   { state: 'composing', blurb: 'an undulating sash of bands' },
   { state: 'breathing', blurb: 'a ring slowly morphing' },
-  { state: 'shaping', blurb: 'circle → triangle → square' }
+  { state: 'shaping', blurb: 'circle → triangle → square' },
+  { state: 'shaping3d', blurb: 'sphere → cube → cone' }
 ];
 
 export function App() {
@@ -26,7 +27,7 @@ export function App() {
   return (
     <div className="page">
       <header>
-        <span className="mono">THINKING-ORBS · SIX STATES · TWO SIZES · AUTO THEME</span>
+        <span className="mono">THINKING-ORBS · TEN STATES · TWO SIZES · AUTO THEME</span>
         <button className="mono theme-btn" type="button" onClick={() => setDark((d) => !d)}>
           {dark ? 'LIGHT' : 'DARK'}
         </button>

@@ -7,6 +7,7 @@ import { paintFrame } from './core';
 import { frameBraid } from './braid';
 import { frameGlobe, frameRubik, frameWave } from './lattice';
 import { frameMorph } from './morph';
+import { frameMorph3d } from './morph3d';
 import { frameOrbits } from './orbits';
 import { frameRibbon } from './ribbon';
 import { frameWeb } from './web';
@@ -26,7 +27,8 @@ export const MODE_FRAMES: Record<ModeKey, ModeFrame> = {
   ribbon: frameRibbon,
   // ring shares ribbon's geometry — the `faceOn` profile flag switches it
   ring: frameRibbon,
-  morph: frameMorph
+  morph: frameMorph,
+  morph3d: frameMorph3d
 };
 
 /** Canvas painters, derived from the geometry. The 2D-canvas binding. */

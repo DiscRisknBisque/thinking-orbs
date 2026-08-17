@@ -15,7 +15,8 @@
       "weaving",
       "composing",
       "breathing",
-      "shaping"
+      "shaping",
+      "shaping3d"
     ],
     "sizes": [
       64,
@@ -34,7 +35,8 @@
       "braid",
       "ribbon",
       "ring",
-      "morph"
+      "morph",
+      "morph3d"
     ]
   },
   "defaults": {
@@ -53,7 +55,8 @@
     "weaving": "braid",
     "composing": "ribbon",
     "breathing": "ring",
-    "shaping": "morph"
+    "shaping": "morph",
+    "shaping3d": "morph3d"
   },
   "labels": {
     "working": "Working…",
@@ -64,7 +67,8 @@
     "weaving": "Weaving…",
     "composing": "Composing…",
     "breathing": "Thinking…",
-    "shaping": "Shaping…"
+    "shaping": "Shaping…",
+    "shaping3d": "Shaping…"
   },
   "baseProfiles": {
     "globe": {
@@ -151,6 +155,16 @@
       "rDot": 0.021,
       "iconD": 1,
       "rMin": 0.25
+    },
+    "morph3d": {
+      "latRings": 17,
+      "lonDensity": 44,
+      "rBase": 0.6,
+      "rDepth": 1.7,
+      "inkFar": 0.62,
+      "inkSpan": 0.54,
+      "rsPow": 0.6,
+      "rMin": 0.3
     }
   },
   "presets": {
@@ -295,6 +309,18 @@
           "spread": 1.45
         }
       }
+    },
+    "morph3d": {
+      "20": {
+        "speed": 2.2,
+        "count": 0.12,
+        "size": 1.7
+      },
+      "64": {
+        "speed": 1.85,
+        "count": 0.42,
+        "size": 1.15
+      }
     }
   },
   "scaling": {
@@ -358,6 +384,15 @@
         "circle",
         "triangle",
         "square"
+      ]
+    },
+    "morph3d": {
+      "hold": 1.4,
+      "morph": 0.9,
+      "shapes": [
+        "sphere",
+        "cube",
+        "cone"
       ]
     },
     "rubik": {

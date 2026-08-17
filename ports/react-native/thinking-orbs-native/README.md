@@ -1,7 +1,7 @@
 # thinking-orbs-native
 
 Dotted thought-orb loading indicators for React Native, rendered with Skia.
-Port of [thinking-orbs](https://orbs.jakubantalik.com) — nine hand-tuned
+Port of [thinking-orbs](https://orbs.jakubantalik.com) — ten hand-tuned
 animated states, two purpose-tuned sizes, automatic dark/light.
 
 > **Status: not yet runtime-verified on a device or simulator.** Geometry,

@@ -1,4 +1,4 @@
-// The shipped tunings: nine states × two sizes, baked from the inkform
+// The shipped tunings: ten states × two sizes, baked from the inkform
 // mini-page tuning session. `count`/`size` are multipliers over the base
 // fine profiles; `speed` multiplies the shared clock. Resolved once per
 // (state, size) pair and cached — the render loop sees plain numbers.
@@ -16,7 +16,8 @@ export type ModeKey =
   | 'braid'
   | 'ribbon'
   | 'ring'
-  | 'morph';
+  | 'morph'
+  | 'morph3d';
 
 export const STATE_TO_MODE: Record<OrbState, ModeKey> = {
   working: 'orbits',
@@ -27,7 +28,8 @@ export const STATE_TO_MODE: Record<OrbState, ModeKey> = {
   weaving: 'braid',
   composing: 'ribbon',
   breathing: 'ring',
-  shaping: 'morph'
+  shaping: 'morph',
+  shaping3d: 'morph3d'
 };
 
 export interface Preset {
@@ -75,6 +77,10 @@ export const PRESETS: Record<ModeKey, Record<OrbSize, Preset>> = {
   morph: {
     64: { speed: 2.405, count: 0.702, size: 0.395, extra: { spread: 1.45 } },
     20: { speed: 2.08, count: 0.53, size: 1.011, extra: { spread: 1.45 } }
+  },
+  morph3d: {
+    64: { speed: 1.85, count: 0.42, size: 1.15 },
+    20: { speed: 2.2, count: 0.12, size: 1.7 }
   }
 };
 

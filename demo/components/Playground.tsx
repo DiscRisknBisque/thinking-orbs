@@ -14,7 +14,8 @@ const STATES: OrbState[] = [
   'weaving',
   'composing',
   'breathing',
-  'shaping'
+  'shaping',
+  'shaping3d'
 ];
 const SIZES: OrbSize[] = [64, 20];
 

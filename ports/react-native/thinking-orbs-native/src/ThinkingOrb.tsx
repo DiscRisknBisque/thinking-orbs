@@ -34,7 +34,8 @@ const LABELS: Record<string, string> = {
   weaving: 'Weaving…',
   composing: 'Composing…',
   breathing: 'Thinking…',
-  shaping: 'Shaping…'
+  shaping: 'Shaping…',
+  shaping3d: 'Shaping…'
 };
 
 /** The static frame reduced-motion users see — same instant as the web. */

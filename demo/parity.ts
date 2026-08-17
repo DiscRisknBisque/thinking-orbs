@@ -26,13 +26,14 @@ const STATES: OrbState[] = [
   'weaving',
   'composing',
   'breathing',
-  'shaping'
+  'shaping',
+  'shaping3d'
 ];
 const SIZES: OrbSize[] = [64, 20];
 
-// Chosen to straddle hold and transition phases. `shaping` has the longest
-// structure (3 shapes × 2.3s = 6.9s before the speed multiplier), so the
-// samples walk across it rather than clustering in one hold.
+// Chosen to straddle hold and transition phases. `shaping` / `shaping3d`
+// have the longest structure (3 shapes × 2.3s = 6.9s before the speed
+// multiplier), so the samples walk across it rather than clustering in one hold.
 export const FREEZE_TIMES = [0.6, 1.7, 3.3, 5.1];
 
 const DPR = 2;

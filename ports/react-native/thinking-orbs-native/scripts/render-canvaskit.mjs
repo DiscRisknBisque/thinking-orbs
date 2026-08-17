@@ -36,7 +36,8 @@ for (const state of [
   'weaving',
   'composing',
   'breathing',
-  'shaping'
+  'shaping',
+  'shaping3d'
 ]) {
   for (const t of [0.6, 3.3]) CASES.push({ state, size: 64, dark: true, t });
 }

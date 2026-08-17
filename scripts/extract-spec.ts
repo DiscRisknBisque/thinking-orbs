@@ -47,7 +47,8 @@ const spec = {
     weaving: 'Weaving…',
     composing: 'Composing…',
     breathing: 'Thinking…',
-    shaping: 'Shaping…'
+    shaping: 'Shaping…',
+    shaping3d: 'Shaping…'
   },
 
   /** Per-mode density/geometry before any preset multiplier. */
@@ -108,6 +109,7 @@ const spec = {
   /** Timing constants that live in mode code rather than presets. */
   timing: {
     morph: { hold: 1.4, morph: 0.9, shapes: ['circle', 'triangle', 'square'] },
+    morph3d: { hold: 1.4, morph: 0.9, shapes: ['sphere', 'cube', 'cone'] },
     rubik: { slotDuration: 0.42, rest: 1.2 }
   }
 };
